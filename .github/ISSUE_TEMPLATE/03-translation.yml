@@ -1,0 +1,44 @@
+name: "🌐 Masalah Terjemahan"
+description: Ucapanmu salah ditangkap atau hasil terjemahannya terasa aneh?
+body:
+  - type: input
+    id: bahasa
+    attributes:
+      label: Dari bahasa apa ke bahasa apa?
+      placeholder: Indonesia → Jepang
+    validations:
+      required: true
+  - type: textarea
+    id: kalimat
+    attributes:
+      label: Apa yang kamu ucapkan atau ketik?
+      placeholder: Aku belum makan.
+    validations:
+      required: true
+  - type: textarea
+    id: hasil
+    attributes:
+      label: Hasil apa yang kamu lihat?
+      description: Tulis transkrip atau terjemahan yang keliru. Kamu bisa melihatnya lagi di Riwayat.
+      placeholder: Di transkrip tertulis “Aku belum makam.”
+    validations:
+      required: true
+  - type: textarea
+    id: harapan
+    attributes:
+      label: Menurutmu, hasilnya seharusnya seperti apa?
+      placeholder: Kata terakhir seharusnya “makan”, bukan “makam”.
+  - type: dropdown
+    id: input
+    attributes:
+      label: Kamu pakai suara atau mengetik?
+      options:
+        - Suara (WhisperKit)
+        - Suara (Apple Speech)
+        - Ketik
+        - Nggak tahu
+  - type: input
+    id: layanan
+    attributes:
+      label: Layanan terjemahan apa yang kamu pakai?
+      placeholder: Groq, Google Gemini, Ollama, atau layanan lain

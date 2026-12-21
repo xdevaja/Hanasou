@@ -1,0 +1,15 @@
+name: "💡 Usulkan Fitur"
+description: Punya ide supaya Hanasou! makin enak dipakai?
+body:
+  - type: textarea
+    id: ide
+    attributes:
+      label: Fitur apa yang kamu inginkan?
+      placeholder: Aku pengin bisa menyematkan terjemahan favorit di Riwayat.
+    validations:
+      required: true
+  - type: textarea
+    id: manfaat
+    attributes:
+      label: Kapan fitur ini bakal berguna buat kamu?
+      placeholder: Saat main bareng teman, aku sering pakai kalimat yang sama.

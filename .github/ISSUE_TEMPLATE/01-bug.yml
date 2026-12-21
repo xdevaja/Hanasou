@@ -1,0 +1,20 @@
+name: "🐛 Laporkan Bug"
+description: Ada yang nggak berfungsi seperti biasanya? Ceritakan di sini.
+body:
+  - type: textarea
+    id: masalah
+    attributes:
+      label: Apa yang terjadi?
+      placeholder: Aku klik ikon あ di bar menu, tapi kolom ketik nggak muncul.
+    validations:
+      required: true
+  - type: textarea
+    id: langkah
+    attributes:
+      label: Apa yang kamu lakukan sebelum masalahnya muncul?
+      placeholder: Aku baru menutup Pengaturan, lalu klik ikon あ.
+  - type: input
+    id: versi
+    attributes:
+      label: Kamu pakai Hanasou! dan macOS versi berapa?
+      placeholder: Hanasou! 1.0 Beta 1 (6), macOS 15.5
