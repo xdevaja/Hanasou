@@ -4,7 +4,7 @@
 
 ![Hanasou! — Bantu kamu ngobrol multibahasa](Documentation/Images/banner-id.png)
 
-<p align="center">Hanasou! 1.0 Beta 1 · <a href="Distribution/Hanasou-Installation.pdf">Panduan instalasi</a></p>
+<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0-beta.1/Hanasou-1.0.0-beta.1-arm64.dmg">Unduh Hanasou! 1.0 Beta 1</a> · <a href="Distribution/Hanasou-Installation.pdf">Panduan instalasi</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0-beta.1">Catatan rilis</a></p>
 
 ## “Suaraku kedengeran, nggak?”
 

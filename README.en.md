@@ -4,7 +4,7 @@
 
 ![Hanasou! — Chat across languages](Documentation/Images/banner-en.png)
 
-<p align="center">Hanasou! 1.0 Beta 1 · <a href="Distribution/Hanasou-Installation.pdf">Installation guide</a></p>
+<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0-beta.1/Hanasou-1.0.0-beta.1-arm64.dmg">Download Hanasou! 1.0 Beta 1</a> · <a href="Distribution/Hanasou-Installation.pdf">Installation guide</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0-beta.1">Release notes</a></p>
 
 ## “Can you hear me?”
 
