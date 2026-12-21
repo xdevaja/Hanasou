@@ -19,15 +19,15 @@
 	<key>CFBundleShortVersionString</key>
 	<string>1.0.0</string>
 	<key>CFBundleVersion</key>
-	<string>5</string>
+	<string>6</string>
 	<key>HanasouBetaNumber</key>
 	<integer>1</integer>
-	<key>NSHumanReadableCopyright</key>
-	<string>© 2026 devaja</string>
 	<key>HanasouReleaseRepository</key>
-	<string></string>
+	<string>xdevaja/Hanasou</string>
 	<key>LSUIElement</key>
 	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 devaja</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Hanasou! records when you hold your shortcut or start Test Microphone. Speech is processed on this Mac.</string>
 </dict>

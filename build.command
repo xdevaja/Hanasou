@@ -21,7 +21,7 @@ cp -R Resources/en.lproj Resources/id.lproj "$contents/Resources/"
 cp "$bin/$exe" "$contents/MacOS/"
 # Remove local source paths from the staged copy before signing.
 strip -S "$contents/MacOS/$exe"
-cp Resources/AppIcon.icns Resources/daily.txt Resources/speech-models.json "$contents/Resources/"
+cp Resources/AppIcon.icns Resources/speech-models.json "$contents/Resources/"
 cp LICENSE "$contents/Resources/Hanasou-LICENSE.txt"
 for f in LICENSE NOTICES; do
   cp "Vendor/WhisperKit/$f" "$contents/Resources/WhisperKit-$f.txt"

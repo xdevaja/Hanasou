@@ -7,8 +7,9 @@ volume='Hanasou!'
 mount="/Volumes/$volume"
 app="$volume.app"
 guide='Hanasou-Installation.pdf'
-mkdir -p .build
-work=$(mktemp -d "$PWD/.build/package.XXXXXXXX")
+# Finder stores the backing image path in .DS_Store alongside the background alias.
+# Keep the writable image outside the checkout and the account's home directory.
+work=$(mktemp -d /private/tmp/hanasou.XXXXXXXX)
 mounted=false
 cleanup() {
   if $mounted; then
@@ -85,6 +86,7 @@ installed="$mount/$app"
 codesign --verify --strict --deep "$installed"
 codesign -dv "$installed" 2>&1 | grep -Fx 'Signature=adhoc' >/dev/null || fail 'Expected ad hoc signing.'
 diff -qr "$bundle" "$installed"
+swift Distribution/Audit.swift "$mount"
 cmp "$out/$guide" "$mount/Installation Guide.pdf"
 cmp Resources/AppIcon.icns "$mount/.VolumeIcon.icns"
 cmp "$work/installer.tiff" "$mount/.background/installer.tiff"
@@ -115,6 +117,7 @@ Prepared locally by devaja on $(date -u '+%Y-%m-%d %H:%M UTC').
 - Release build and self-tests before packaging and from the mounted image
 - App and image signature verification, disk integrity and checksum verification
 - Mounted app matched the staged bundle, including version and build
+- Volume file inventory, licenses, resource contents and local account path checks
 - Finder window size, item positions, background, volume icon, Applications link and bilingual PDF
 - Separate disposable installer test covering a mounted DMG and temporary destination
 
