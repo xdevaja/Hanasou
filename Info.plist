@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Hanasou!</string>
+	<key>CFBundleExecutable</key>
+	<string>Hanasou</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.devaja.hanasou</string>
+	<key>CFBundleName</key>
+	<string>Hanasou!</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>5</string>
+	<key>HanasouBetaNumber</key>
+	<integer>1</integer>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 devaja</string>
+	<key>HanasouReleaseRepository</key>
+	<string></string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Hanasou! records when you hold your shortcut or start Test Microphone. Speech is processed on this Mac.</string>
+</dict>
+</plist>

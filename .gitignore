@@ -1,0 +1,37 @@
+/Models/
+/.build/
+/.swiftpm/
+/*.app/
+/.previous-*/
+.DS_Store
+*.mlmodelc/
+*.mlpackage/
+*.gguf
+*.safetensors
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.p8
+*.keychain-db
+*.mobileprovision
+*.provisionprofile
+
+# Local recordings, collections and exports
+*.sqlite
+*.sqlite-*
+*.wav
+*.m4a
+*.aiff
+*.flac
+*.jsonl
+/Collection/
+/Exports/
+Hanasou-training-*/
+Hanasou-evaluation-*/
+
+# Local release packages and reports
+/Release/
