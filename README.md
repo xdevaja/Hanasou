@@ -1,10 +1,12 @@
 <a name="atas"></a>
 
-<p align="right"><strong>Bahasa Indonesia</strong> · <a href="README.en.md">English</a></p>
-
 ![Hanasou! — Bantu kamu ngobrol multibahasa](Documentation/Images/banner-id.png)
 
-<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0-beta.1/Hanasou-1.0.0-beta.1-arm64.dmg">Unduh Hanasou! 1.0 Beta 1</a> · <a href="Distribution/Hanasou-Installation.pdf">Panduan instalasi</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0-beta.1">Catatan rilis</a></p>
+<h1 align="center">Hanasou!</h1>
+
+<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0-beta.1/Hanasou-1.0.0-beta.1-arm64.dmg">Unduh Hanasou</a> · <a href="Distribution/Hanasou-Installation.pdf">Panduan instalasi</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0-beta.1">Catatan rilis</a></p>
+
+<p align="center"><strong>Bahasa Indonesia</strong> · <a href="README.en.md">English</a></p>
 
 ## “Suaraku kedengeran, nggak?”
 

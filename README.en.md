@@ -1,10 +1,12 @@
 <a name="top"></a>
 
-<p align="right"><a href="README.md">Bahasa Indonesia</a> · <strong>English</strong></p>
-
 ![Hanasou! — Chat across languages](Documentation/Images/banner-en.png)
 
-<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0-beta.1/Hanasou-1.0.0-beta.1-arm64.dmg">Download Hanasou! 1.0 Beta 1</a> · <a href="Distribution/Hanasou-Installation.pdf">Installation guide</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0-beta.1">Release notes</a></p>
+<h1 align="center">Hanasou!</h1>
+
+<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0-beta.1/Hanasou-1.0.0-beta.1-arm64.dmg">Download Hanasou</a> · <a href="Distribution/Hanasou-Installation.pdf">Installation guide</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0-beta.1">Release notes</a></p>
+
+<p align="center"><a href="README.md">Bahasa Indonesia</a> · <strong>English</strong></p>
 
 ## “Can you hear me?”
 
