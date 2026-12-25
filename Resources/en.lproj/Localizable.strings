@@ -494,7 +494,7 @@
 "Provider unavailable" = "Provider unavailable";
 "Push to talk" = "Push to talk";
 "Quit" = "Quit";
-"Quit One Tap Transcribe first." = "Quit One Tap Transcribe first.";
+"Other apps can also hear modifier keys alone. Use a different key for each app." = "Other apps can also hear modifier keys alone. Use a different key for each app.";
 "Quota unavailable. Check OpenRouter." = "Quota unavailable. Check OpenRouter.";
 "Reading speed" = "Reading speed";
 "Ready" = "Ready";
@@ -578,7 +578,6 @@
 "Setup Guide ↗" = "Setup Guide ↗";
 "Setup required" = "Setup required";
 "Short" = "Short";
-"Shortcut conflict" = "Shortcut conflict";
 "Shortcut unavailable. Choose another." = "Shortcut unavailable. Choose another.";
 "Shortcuts" = "Shortcuts";
 "Show Last Translation" = "Show Last Translation";

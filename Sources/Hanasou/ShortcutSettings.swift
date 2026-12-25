@@ -30,6 +30,9 @@ struct ShortcutSettings: View {
       Text(ui("Keyboard Shortcuts"))
     } footer: {
       Text(ui("Click a shortcut to change it."))
+      if p.o.binding(.hold).sides != 0 {
+        Text(ui("Other apps can also hear modifier keys alone. Use a different key for each app."))
+      }
     }
     .disabled(p.working || p.lab.testing || p.lab.recording)
     .sheet(item: $editing, onDismiss: { p.recordingShortcut = false }) { action in
@@ -66,6 +69,7 @@ private struct ShortcutRecorder: View {
           ui("Use the opposite side of the keyboard for combinations that share a push-to-talk modifier.")
       }
     }
+    if let choice, choice.sides != 0 { return ui("Other apps can also hear modifier keys alone. Use a different key for each app.") }
     return action == .hold
       ? ui("Hold one or two modifier keys, or press a key with ⌘, ⌥ or ⌃.")
       : ui("Press a key with ⌘, ⌥ or ⌃. You can also include Shift.")
@@ -87,6 +91,10 @@ private struct ShortcutRecorder: View {
         Button(ui("Cancel")) { dismiss() }
         Button(ui("Save")) {
           if let choice {
+            guard DraftHotKey.isAvailable(choice) else {
+              warning = ui("Shortcut unavailable. Choose another.")
+              return
+            }
             p.o.setBinding(choice, for: action)
             dismiss()
           }

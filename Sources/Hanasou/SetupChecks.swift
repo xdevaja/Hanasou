@@ -134,6 +134,7 @@ extension Controller {
       p.o = saved
     }
     precondition(p.lab.downloading == nil && !p.lab.recording)
+    let beforeTyping = p.o
     flow.progress.typingOnly = true
     flow.progress.step = .ready
     precondition(SetupProgress.saved(d)?.typingOnly == true)
@@ -144,7 +145,11 @@ extension Controller {
     p.interfaceLanguage = .indonesian
     try await snapshot("shortcuts-id")
     p.interfaceLanguage = .english
+    p.lab.available = false
+    flow.progress.typingOnly = true
+    precondition(Setup(p).progress.typingOnly == true)
     flow.finish(true)
+    precondition(p.o == beforeTyping && !p.lab.recording && p.lab.downloading == nil)
     precondition(!SetupProgress.shouldOpen(d) && SetupProgress.saved(d) == nil)
     precondition(setupWindow == nil && panel.interactive && p.history.isEmpty)
     draftPopup.hide()

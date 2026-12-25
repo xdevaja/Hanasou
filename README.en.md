@@ -4,7 +4,7 @@
 
 <h1 align="center">Hanasou!</h1>
 
-<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0-beta.1/Hanasou-1.0.0-beta.1-arm64.dmg">Download Hanasou</a> · <a href="Distribution/Hanasou-Installation.pdf">Installation guide</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0-beta.1">Release notes</a></p>
+<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0/Hanasou-1.0.0-arm64.dmg">Download Hanasou</a> · <a href="Distribution/Hanasou-Installation.pdf">Installation guide</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0">Release notes</a></p>
 
 <p align="center"><a href="README.md">Bahasa Indonesia</a> · <strong>English</strong></p>
 
@@ -33,13 +33,15 @@ Hanasou! is a free translation app that lives in your Mac’s menu bar. Speak or
 
 You’ll need a Mac with **Apple silicon** (M1 or later) running **macOS 14 Sonoma** or later.
 
-1. Download Hanasou! 1.0 Beta 1 and open the DMG.
+1. Download Hanasou! 1.0 and open the DMG.
 2. Drag **Hanasou!** into **Applications**.
 3. Open Hanasou! from your Applications folder.
 
 <p align="center"><img src="Documentation/Images/installer.png" width="468" alt="Drag Hanasou! into Applications in Finder"></p>
 
-Apple hasn’t notarized this beta yet. If macOS can’t verify the app, follow the steps in the [installation guide](Distribution/Hanasou-Installation.pdf).
+Upgrading from Beta 1? Quit Hanasou! first, then replace the existing app in Finder. Your settings and history carry over.
+
+Apple hasn’t notarized this release yet. If macOS can’t verify the app, follow the steps in the [installation guide](Distribution/Hanasou-Installation.pdf).
 
 ## First-time setup
 

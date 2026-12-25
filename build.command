@@ -10,6 +10,14 @@ if [[ $# == 2 && $1 == --stage-only ]]; then
   mkdir "$stage"
 elif [[ $# == 0 ]]; then
   stage=$(mktemp -d "$PWD/.build/bundle.XXXXXXXX")
+  cleanup_stage() {
+    if [[ -d "$stage/previous.app" && ! -d "$name.app" ]]; then
+      echo "Keeping $stage/previous.app because $name.app was not restored." >&2
+      return
+    fi
+    rm -rf "$stage"
+  }
+  trap cleanup_stage EXIT
 else
   echo "Usage: ./build.command [--stage-only NEW_DIRECTORY]" >&2
   exit 2

@@ -4,7 +4,7 @@
 
 <h1 align="center">Hanasou!</h1>
 
-<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0-beta.1/Hanasou-1.0.0-beta.1-arm64.dmg">Unduh Hanasou</a> · <a href="Distribution/Hanasou-Installation.pdf">Panduan instalasi</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0-beta.1">Catatan rilis</a></p>
+<p align="center"><a href="https://github.com/xdevaja/Hanasou/releases/download/v1.0.0/Hanasou-1.0.0-arm64.dmg">Unduh Hanasou</a> · <a href="Distribution/Hanasou-Installation.pdf">Panduan instalasi</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0">Catatan rilis</a></p>
 
 <p align="center"><strong>Bahasa Indonesia</strong> · <a href="README.en.md">English</a></p>
 
@@ -33,13 +33,15 @@ Hanasou! adalah aplikasi penerjemah gratis yang bisa kamu buka dari bar menu Mac
 
 Kamu perlu Mac dengan **Apple silicon** (M1 atau lebih baru) dan **macOS 14 Sonoma** atau lebih baru.
 
-1. Unduh Hanasou! 1.0 Beta 1, lalu buka file DMG.
+1. Unduh Hanasou! 1.0, lalu buka file DMG.
 2. Seret **Hanasou!** ke folder **Applications**.
 3. Buka Hanasou! dari folder Applications.
 
 <p align="center"><img src="Documentation/Images/installer.png" width="468" alt="Seret Hanasou! ke folder Applications di Finder"></p>
 
-Versi beta ini belum dinotarisasi oleh Apple. Kalau macOS tidak bisa memverifikasi aplikasi, ikuti langkah di [panduan instalasi](Distribution/Hanasou-Installation.pdf).
+Sudah pakai Beta 1? Tutup Hanasou! dulu, lalu ganti aplikasi lama lewat Finder. Pengaturan dan riwayat tetap tersimpan.
+
+Versi ini belum dinotarisasi oleh Apple. Kalau macOS tidak bisa memverifikasi aplikasi, ikuti langkah di [panduan instalasi](Distribution/Hanasou-Installation.pdf).
 
 ## Pertama kali buka Hanasou!
 

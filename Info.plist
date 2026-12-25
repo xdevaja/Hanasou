@@ -19,9 +19,7 @@
 	<key>CFBundleShortVersionString</key>
 	<string>1.0.0</string>
 	<key>CFBundleVersion</key>
-	<string>6</string>
-	<key>HanasouBetaNumber</key>
-	<integer>1</integer>
+	<string>7</string>
 	<key>HanasouReleaseRepository</key>
 	<string>xdevaja/Hanasou</string>
 	<key>LSUIElement</key>

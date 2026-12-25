@@ -28,6 +28,33 @@ final class DraftHotKey {
   private var generation: UInt32 = 0
   var pressed: (() -> Void)?
 
+  static func isSystemShortcut(_ binding: ShortcutBinding, in entries: [[String: NSNumber]]) -> Bool {
+    guard let code = binding.keyCode else { return false }
+    return entries.contains {
+      $0[kHISymbolicHotKeyEnabled as String]?.boolValue == true
+        && $0[kHISymbolicHotKeyCode as String]?.uint32Value == UInt32(code)
+        && $0[kHISymbolicHotKeyModifiers as String]?.uint32Value == binding.modifiers
+    }
+  }
+
+  // Check while our own binding is unregistered. Shared registration alone
+  // succeeds even when an exclusive owner would prevent delivery.
+  static func isAvailable(_ binding: ShortcutBinding) -> Bool {
+    guard let code = binding.keyCode else { return true }
+    var keys: Unmanaged<CFArray>?
+    if CopySymbolicHotKeys(&keys) == noErr,
+      let entries = keys?.takeRetainedValue() as? [[String: NSNumber]],
+      isSystemShortcut(binding, in: entries)
+    { return false }
+    var probe: EventHotKeyRef?
+    guard RegisterEventHotKey(
+      UInt32(code), binding.modifiers, EventHotKeyID(signature: 0x484E5052, id: 1),
+      GetApplicationEventTarget(), UInt32(kEventHotKeyExclusive), &probe) == noErr,
+      let probe
+    else { return false }
+    return UnregisterEventHotKey(probe) == noErr
+  }
+
   func register(_ shortcut: TypingShortcut) -> Bool {
     register(.legacy(shortcut))
   }
@@ -36,6 +63,7 @@ final class DraftHotKey {
     invalidate()
     guard let code = shortcut.keyCode else { return true }
     generation &+= 1
+    guard Self.isAvailable(shortcut) else { return false }
     var events = [kEventHotKeyPressed, kEventHotKeyReleased].map {
       EventTypeSpec(eventClass: OSType(kEventClassKeyboard), eventKind: UInt32($0))
     }

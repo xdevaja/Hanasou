@@ -647,12 +647,6 @@ final class Controller: NSObject, NSApplicationDelegate, NSMenuDelegate {
       display(p.speech)
       return
     }
-    if !NSRunningApplication.runningApplications(withBundleIdentifier: "com.onetap.transcribe")
-      .isEmpty
-    {
-      display(ui("Shortcut conflict"), ui("Quit One Tap Transcribe first."))
-      return
-    }
     switch AVCaptureDevice.authorizationStatus(for: .audio) {
     case .notDetermined:
       p.working = true

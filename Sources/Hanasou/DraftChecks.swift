@@ -157,6 +157,9 @@ private func checkDraftRegistration() {
     return
   }
   defer { registration.invalidate() }
+  precondition(!DraftHotKey.isAvailable(.legacy(selected)))
+  precondition(DraftHotKey.isAvailable(.modifier(0x2000)))
+  precondition(DraftHotKey.isAvailable(.off))
   func send(_ kind: Int) {
     var event: EventRef?
     precondition(CreateEvent(nil, OSType(kEventClassKeyboard), UInt32(kind), 0, 0, &event) == noErr)
@@ -178,6 +181,8 @@ private func checkDraftRegistration() {
   send(kEventHotKeyReleased)
   precondition(releases == 2 && !registration.held)
   precondition(registration.register(.disabled))
+  precondition(DraftHotKey.isAvailable(.legacy(selected)))
+  print("Passed occupied and released shortcut checks and modifier-only bypass")
   send(kEventHotKeyPressed)
   precondition(count == 2)
   print(
@@ -186,6 +191,16 @@ private func checkDraftRegistration() {
 }
 
 private func checkBindings() {
+  let systemChord = ShortcutBinding.legacy(.optionSpace)
+  var system: [String: NSNumber] = [
+    kHISymbolicHotKeyEnabled as String: true,
+    kHISymbolicHotKeyCode as String: NSNumber(value: kVK_Space),
+    kHISymbolicHotKeyModifiers as String: NSNumber(value: systemChord.modifiers),
+  ]
+  precondition(DraftHotKey.isSystemShortcut(systemChord, in: [system]))
+  precondition(!DraftHotKey.isSystemShortcut(.legacy(.controlOptionSpace), in: [system]))
+  system[kHISymbolicHotKeyEnabled as String] = false
+  precondition(!DraftHotKey.isSystemShortcut(systemChord, in: [system]))
   var options = Options()
   for old in TypingShortcut.allCases {
     options.typingShortcut = old

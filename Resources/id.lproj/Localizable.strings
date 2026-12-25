@@ -494,7 +494,7 @@
 "Provider unavailable" = "Penyedia tidak tersedia";
 "Push to talk" = "Tahan untuk bicara";
 "Quit" = "Keluar";
-"Quit One Tap Transcribe first." = "Tutup One Tap Transcribe terlebih dahulu.";
+"Other apps can also hear modifier keys alone. Use a different key for each app." = "Aplikasi lain juga bisa mendeteksi tombol pengubah saja. Gunakan tombol berbeda untuk setiap aplikasi.";
 "Quota unavailable. Check OpenRouter." = "Kuota tidak tersedia. Periksa OpenRouter.";
 "Reading speed" = "Kecepatan membaca";
 "Ready" = "Siap";
@@ -578,7 +578,6 @@
 "Setup Guide ↗" = "Panduan penyiapan ↗";
 "Setup required" = "Perlu penyiapan";
 "Short" = "Pendek";
-"Shortcut conflict" = "Pintasan bentrok";
 "Shortcut unavailable. Choose another." = "Pintasan tidak tersedia. Pilih yang lain.";
 "Shortcuts" = "Pintasan";
 "Show Last Translation" = "Tampilkan terjemahan terakhir";
