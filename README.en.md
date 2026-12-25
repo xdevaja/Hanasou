@@ -53,9 +53,9 @@ For quick translations during a call, start with **Groq**. To translate offline,
 
 | Service | Cost | How to get started |
 | --- | --- | --- |
-| **Groq** | Limited free tier | [Create a Groq API key](https://console.groq.com/keys). Click **Connect Groq…**, paste your key, choose a model, then click **Save & Use**. |
-| **Google Gemini** | Limited free tier | Create an API key in [Google AI Studio](https://aistudio.google.com/apikey). Click **Connect Google Gemini…**, paste your key, then click **Test & Continue**. |
-| **Ollama on this Mac** | Free | Install and open [Ollama](https://ollama.com/download/mac). Click **Manage Models…** to download the recommended model (about 2.5 GB). |
+| **Groq (cloud)** | Limited free tier | [Create a Groq API key](https://console.groq.com/keys). Click **Connect Groq…**, paste your key, choose a model, then click **Save & Use**. |
+| **Google Gemini (cloud)** | Limited free tier | Create an API key in [Google AI Studio](https://aistudio.google.com/apikey). Click **Connect Google Gemini…**, paste your key, then click **Test & Continue**. |
+| **Ollama (offline)** | Free | Install and open [Ollama](https://ollama.com/download/mac). Click **Manage Models…** to download the recommended model (about 2.5 GB). |
 
 Free usage limits vary by service, model, and account. Already use Cloudflare or OpenRouter? Choose **Other Provider…**. You can also add a service that supports the OpenAI API.
 

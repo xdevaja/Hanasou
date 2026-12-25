@@ -53,9 +53,9 @@ Butuh terjemahan cepat saat ngobrol? Coba **Groq** dulu. Kalau mau menerjemahkan
 
 | Layanan | Biaya | Cara mulai |
 | --- | --- | --- |
-| **Groq** | Gratis terbatas | Buat [API key di Groq](https://console.groq.com/keys). Klik **Hubungkan Groq…**, tempel API key, pilih model, lalu klik **Simpan & gunakan**. |
-| **Google Gemini** | Gratis terbatas | Buat API key di [Google AI Studio](https://aistudio.google.com/apikey). Hubungkan Gemini, tempel API key, lalu klik **Uji & lanjutkan**. |
-| **Ollama di Mac ini** | Gratis | Instal dan buka [Ollama](https://ollama.com/download/mac). Klik **Kelola model…** untuk mengunduh model yang disarankan (sekitar 2,5 GB). |
+| **Groq (cloud)** | Gratis terbatas | Buat [API key di Groq](https://console.groq.com/keys). Klik **Hubungkan Groq…**, paste API key, pilih model, lalu klik **Simpan & gunakan**. |
+| **Google Gemini (cloud)** | Gratis terbatas | Buat API key di [Google AI Studio](https://aistudio.google.com/apikey). Hubungkan Gemini, paste API key, lalu klik **Uji & lanjutkan**. |
+| **Ollama (offline)** | Gratis | Instal dan buka [Ollama](https://ollama.com/download/mac). Klik **Kelola model…** untuk mengunduh model yang disarankan (sekitar 2,5 GB). |
 
 Kuota gratis tergantung layanan, model, dan akunmu. Kalau sudah punya akun Cloudflare atau OpenRouter, kamu bisa memilihnya lewat **Penyedia lain**. Kamu juga bisa menambahkan layanan yang kompatibel dengan API OpenAI.
 
